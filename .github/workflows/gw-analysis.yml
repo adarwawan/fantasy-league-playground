@@ -95,7 +95,8 @@ jobs:
           for nb in \
             analysis/07-point-source/point_source_contribution_26.ipynb \
             analysis/09-gameweek-buckets/gameweek_buckets_26.ipynb \
-            analysis/10-bonus-distribution/bonus_distribution_26.ipynb; do
+            analysis/10-bonus-distribution/bonus_distribution_26.ipynb \
+            analysis/11-returns-conceded/returns_conceded_26.ipynb; do
             jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=600 "$nb"
           done
 
@@ -112,4 +113,4 @@ jobs:
           git push origin "auto/gw-$GW"
           gh pr create --base "${{ github.event.repository.default_branch }}" --head "auto/gw-$GW" \
             --title "Refresh analysis after GW$GW" \
-            --body "Automated re-run of the 2026-27 point-source, gameweek-bucket and bonus-distribution notebooks after GW$GW finished (FPL data checked)."
+            --body "Automated re-run of the 2026-27 point-source, gameweek-bucket, bonus-distribution and returns-conceded notebooks after GW$GW finished (FPL data checked)."
