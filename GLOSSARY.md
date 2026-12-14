@@ -20,6 +20,10 @@ _Avoid_: Defence, victim
 The team whose players got the returns against the conceding team, whatever their position.
 _Avoid_: Opponent, scoring team
 
+**Trend**:
+How a conceding team's recent returns conceded compare with its season average: worse (more), better (fewer) or same.
+_Avoid_: Form
+
 **Returns conceded**:
 The number of players on the attacking team who got a return against the conceding team, including those who played only briefly. It counts players, not points.
 _Avoid_: Points conceded

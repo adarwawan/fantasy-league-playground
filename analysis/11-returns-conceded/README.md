@@ -10,6 +10,8 @@ Terms are defined in [GLOSSARY.md](../../GLOSSARY.md).
 ## Output
 - **Season table:** one row per conceding team, ranked by returns conceded per match, with double
   digits, players with a goal or assist, a GK/DEF/MID/FWD split and a home/away split.
+- **Trend table:** season average against each team's last 6 matches, labelled worse (conceding more),
+  better, or same (within 0.5 returns per match).
 - **Versus grid:** conceding team × attacking team, each meeting as `returns (double digits)`.
 - **Match log:** one row per match and conceding team; `conceded_by("Coventry City")` drills down.
 
