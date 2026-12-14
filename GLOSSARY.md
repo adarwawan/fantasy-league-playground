@@ -1,0 +1,25 @@
+# Fantasy League Analysis
+
+The language used to study how FPL points are scored and conceded.
+
+## Language
+
+**Return**:
+A player scoring 5 or more FPL points in one match, from any source.
+_Avoid_: Attacking return (goals and assists only), haul
+
+**Double digit**:
+A return of 10 or more points. Every double digit is also a return.
+_Avoid_: Haul, big return
+
+**Conceding team**:
+The team whose opponents' returns are being counted.
+_Avoid_: Defence, victim
+
+**Attacking team**:
+The team whose players got the returns against the conceding team, whatever their position.
+_Avoid_: Opponent, scoring team
+
+**Returns conceded**:
+The number of players on the attacking team who got a return against the conceding team, including those who played only briefly. It counts players, not points.
+_Avoid_: Points conceded
