@@ -27,3 +27,10 @@ _Avoid_: Form
 **Returns conceded**:
 The number of players on the attacking team who got a return against the conceding team, including those who played only briefly. It counts players, not points.
 _Avoid_: Points conceded
+
+**Difficulty**:
+How hard it is to get returns against a team, read from its returns conceded per match this season: more conceded is easier.
+_Avoid_: FDR (FPL's own pre-season rating, a different measure)
+
+**Fixture ticker**:
+Each team's upcoming opponents by gameweek, coloured by difficulty. The defensive ticker reads difficulty from returns conceded to GK and DEF; the attacking ticker from returns conceded to MID and FWD.
