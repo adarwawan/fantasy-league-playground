@@ -9,13 +9,19 @@ Terms are defined in [GLOSSARY.md](../../GLOSSARY.md).
 
 ## Output
 - **Season table:** one row per conceding team, ranked by returns conceded per match, with double
-  digits, players with a goal or assist, a GK/DEF/MID/FWD split and a home/away split.
+  digits, players with a goal or assist, a GK/DEF/MID/FWD split and a home/away split. Coloured by difficulty.
+- **Fixture tickers:** each team's next 6 gameweeks, sorted by the sum over all fixtures
+  (doubles add, blanks count zero): a defensive ticker coloured by
+  what each opponent concedes to GK + DEF, and an attacking one for MID + FWD.
+  Each row ends with that team's top 3 players in the same half, as `name returns (double digits)`.
 - **Trend table:** season average against each team's last 6 matches, labelled worse (conceding more),
   better, or same (within 0.5 returns per match).
 - **Versus grid:** conceding team × attacking team, each meeting as `returns (double digits)`.
 - **Match log:** one row per match and conceding team; `conceded_by("Coventry City")` drills down.
 
 ## Caveats
+- Difficulty comes from this season's returns conceded, not FPL's FDR; it ignores the opponent's
+  home/away split and the strength of who they have played.
 - The count treats a 5-point clean-sheet defender and a 20-point hat-trick alike; read it with the
   double-digit column.
 - A 0-0 or clean-sheet win lifts the winner's whole back line past 5, so one shutout can add several
