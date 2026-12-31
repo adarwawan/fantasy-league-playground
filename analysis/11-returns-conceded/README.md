@@ -12,16 +12,20 @@ Terms are defined in [GLOSSARY.md](../../GLOSSARY.md).
   digits, players with a goal or assist, a GK/DEF/MID/FWD split and a home/away split. Coloured by difficulty.
 - **Fixture tickers:** each team's next 6 gameweeks, sorted by the sum over all fixtures
   (doubles add, blanks count zero): a defensive ticker coloured by
-  what each opponent concedes to GK + DEF, and an attacking one for MID + FWD.
-  Each row ends with that team's top 3 players in the same half, as `name returns (double digits)`.
+  what each opponent concedes to GK + DEF, and an attacking one for MID + FWD. Both use the opponent's
+  home or away average for that fixture, blended with its overall average (`VENUE_K`).
+  Each row ends with up to 3 of that team's frequent scorers in the same half, as `name returns (double digits)`:
+  players with at least X double digits or 2X returns, where X is √(completed gameweeks) rounded down.
 - **Trend table:** season average against each team's last 6 matches, labelled worse (conceding more),
   better, or same (within 0.5 returns per match).
 - **Versus grid:** conceding team × attacking team, each meeting as `returns (double digits)`.
 - **Match log:** one row per match and conceding team; `conceded_by("Coventry City")` drills down.
 
 ## Caveats
-- Difficulty comes from this season's returns conceded, not FPL's FDR; it ignores the opponent's
-  home/away split and the strength of who they have played.
+- Difficulty comes from this season's returns conceded, not FPL's FDR; it ignores the
+  strength of who they have played.
+- The tickers' home/away averages rest on few matches per venue. The blend dampens that noise but does
+  not remove it.
 - The count treats a 5-point clean-sheet defender and a 20-point hat-trick alike; read it with the
   double-digit column.
 - A 0-0 or clean-sheet win lifts the winner's whole back line past 5, so one shutout can add several
